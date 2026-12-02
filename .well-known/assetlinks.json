@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.quinty.kxmpzq",
+      "sha256_cert_fingerprints": [
+        "B7:0E:D6:1C:83:8B:5F:C3:7E:3C:C5:2A:2B:26:F0:A4:FF:65:52:E1:48:1B:FB:2B:55:EB:68:48:57:D7:6A:8E"
+      ]
+    }
+  }
+]
